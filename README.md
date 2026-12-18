@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Fabri 👋
 
-<!--
-**iamfabri/iamfabri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> "Talk is cheap. Show me the code." — Linus Torvalds
 
-Here are some ideas to get you started:
+I design, prototype and orchestrate software, using AI as my main tool to turn
+ideas into working products. English teacher from Varginha, Brazil, building a
+career around structuring, analyzing and architecting systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- **Prototype fast:** playable, interactive ideas in days (games, tools, landing pages)
+- **Structure & analyze:** break a problem down, choose the stack, define the flow
+- **Orchestrate AI:** work with models like a team, with clear specs and review
+- **Build games:** narrative and educational games, on the web and in Godot
+- **Teach:** I build educational tools for my own English classes
+
+## Selected projects
+- [Farol VII](https://iamfabri.github.io/farol7/): narrative game I'm building solo in Godot (landing page and waitlist)
+- [ET Varginha 2D](https://iamfabri.github.io/et-varginha-game-2d/): narrative point-and-click game
+- [Exchange Program Game](https://iamfabri.github.io/exchange-program-game/): English learning through an exchange trip
+- [Escolha e Crie](https://iamfabri.github.io/escolha-e-crie/): story generator and mini-game for the classroom
+- [The Vault Riddle](https://iamfabri.github.io/vault-riddle/): classroom math game (PT/EN)
+- **Pathfinder:** Django platform in private development
+
+## Stack
+Python · Django · JavaScript · HTML/CSS · Godot · Git · AI-assisted workflows
+
+## Languages
+Portuguese (native) · English · Spanish
+
+## Find me
+[Portfolio](https://iamfabri.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/fabr%C3%ADcio-figueiredo-3b56a7250/)
