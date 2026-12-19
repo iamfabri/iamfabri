@@ -19,6 +19,7 @@ career around structuring, analyzing and architecting systems.
 - [Exchange Program Game](https://iamfabri.github.io/exchange-program-game/): English learning through an exchange trip
 - [Escolha e Crie](https://iamfabri.github.io/escolha-e-crie/): story generator and mini-game for the classroom
 - [The Vault Riddle](https://iamfabri.github.io/vault-riddle/): classroom math game (PT/EN)
+- [Claudia Cordeiro](https://iamfabri.github.io/claudia-cordeiro/): landing page for the Claudia Cordeiro Oficial YouTube channel
 - [Lighthouse status line](https://github.com/iamfabri/lighthouse-statusline): custom status line and mod for Claude Code
 - **Pathfinder:** Django platform in private development
 
