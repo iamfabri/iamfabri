@@ -17,10 +17,10 @@ career around structuring, analyzing and architecting systems.
 - [Farol VII](https://iamfabri.github.io/farol7/): narrative game I'm building solo in Godot (landing page and waitlist)
 - [ET Varginha 2D](https://iamfabri.github.io/et-varginha-game-2d/): narrative point-and-click game
 - [Exchange Program Game](https://iamfabri.github.io/exchange-program-game/): English learning through an exchange trip
-- [Escolha e Crie](https://iamfabri.github.io/escolha-e-crie/): story generator and mini-game for the classroom
-- [The Vault Riddle](https://iamfabri.github.io/vault-riddle/): classroom math game (PT/EN)
-- [Claudia Cordeiro](https://iamfabri.github.io/claudia-cordeiro/): landing page for the Claudia Cordeiro Oficial YouTube channel
 - [Lighthouse status line](https://github.com/iamfabri/lighthouse-statusline): custom status line and mod for Claude Code
+- [The Vault Riddle](https://iamfabri.github.io/vault-riddle/): classroom math game (PT/EN)
+- [Escolha e Crie](https://iamfabri.github.io/escolha-e-crie/): story generator and mini-game for the classroom
+- [Claudia Cordeiro](https://iamfabri.github.io/claudia-cordeiro/): landing page for the Claudia Cordeiro Oficial YouTube channel
 - **Pathfinder:** Django platform in private development
 
 ## Stack
