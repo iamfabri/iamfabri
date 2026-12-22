@@ -14,13 +14,13 @@ career around structuring, analyzing and architecting systems.
 - **Teach:** I build educational tools for my own English classes
 
 ## Selected projects
-- [Farol VII](https://iamfabri.github.io/farol7/): narrative game I'm building solo in Godot (landing page and waitlist)
-- [ET Varginha 2D](https://iamfabri.github.io/et-varginha-game-2d/): narrative point-and-click game
-- [Exchange Program Game](https://iamfabri.github.io/exchange-program-game/): English learning through an exchange trip
+- [Farol VII](https://iamfabri.com/farol7/): narrative game I'm building solo in Godot (landing page and waitlist)
+- [ET Varginha 2D](https://iamfabri.com/et-varginha-game-2d/): narrative point-and-click game
+- [Exchange Program Game](https://iamfabri.com/exchange-program-game/): English learning through an exchange trip
 - [Lighthouse status line](https://github.com/iamfabri/lighthouse-statusline): custom status line and mod for Claude Code
-- [The Vault Riddle](https://iamfabri.github.io/vault-riddle/): classroom math game (PT/EN)
-- [Escolha e Crie](https://iamfabri.github.io/escolha-e-crie/): story generator and mini-game for the classroom
-- [Claudia Cordeiro](https://iamfabri.github.io/claudia-cordeiro/): landing page for the Claudia Cordeiro Oficial YouTube channel
+- [The Vault Riddle](https://iamfabri.com/vault-riddle/): classroom math game (PT/EN)
+- [Escolha e Crie](https://iamfabri.com/escolha-e-crie/): story generator and mini-game for the classroom
+- [Claudia Cordeiro](https://iamfabri.com/claudia-cordeiro/): landing page for the Claudia Cordeiro Oficial YouTube channel
 - **Pathfinder:** Django platform in private development
 
 ## Stack
@@ -30,4 +30,4 @@ Python · Django · JavaScript · HTML/CSS · Godot · Git · AI-assisted workfl
 Portuguese (native) · English · Spanish
 
 ## Find me
-[Portfolio](https://iamfabri.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/fabr%C3%ADcio-figueiredo-3b56a7250/)
+[Website](https://iamfabri.com/) · [Portfolio](https://iamfabri.com/portfolio/) · [LinkedIn](https://www.linkedin.com/in/iamfabri/)
